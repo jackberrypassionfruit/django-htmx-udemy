@@ -119,11 +119,6 @@ STATIC_URL = 'static/'
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.0/ref/settings/#default-auto-field
 
-<<<<<<< HEAD
-DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
-AUTH_USER_MODEL = 'core.User'
-LOGIN_REDIRECT_URL = '/'
-=======
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 AUTH_USER_MODEL = "core.User"
 LOGIN_REDIRECT_URL = "/"
@@ -162,4 +157,3 @@ AWS_DEFAULT_REGION = "garage"   # keep for completeness
 AWS_S3_ENDPOINT_URL = "http://localhost:3900"
 AWS_QUERYSTRING_AUTH = True  # Generate presigned URLs (default behavior)
 AWS_QUERYSTRING_EXPIRE = 3600  # URL expiration time in seconds (1 hour)
->>>>>>> d0c5f7a (my first commit)
